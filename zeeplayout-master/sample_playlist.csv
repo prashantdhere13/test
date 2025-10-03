@@ -1,0 +1,8 @@
+asset_id,duration,cue_point,title,event_type,input_protocol,source_url
+asset001,120,30,News Segment 1,recorded,,
+asset002,180,60,Sports Highlight,recorded,,
+asset003,240,120,Weather Report,recorded,,
+asset004,300,180,Entertainment News,recorded,,
+asset005,150,90,Breaking News,recorded,,
+live001,1800,900,Live Sports Event,live,rtmp,rtmp://example.com/live/stream1
+live002,1800,900,Live News Event,live,srt,srt://example.com:1234?latency=200
